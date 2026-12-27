@@ -11,6 +11,8 @@ Read `../org/HANDOFF.md` for current state. For brand voice and business context
 | File | Purpose |
 |---|---|
 | `index.html` | Landing page — lead capture, early access CTA |
+| `contact/`, `terms/`, `privacy/`, `refunds/` | Policy pages. Stripe and SMS carrier reviews rely on these URLs, so keep them live |
+| `pages.css` | Shared styles for the policy pages |
 | `hero.jpg` | Hero image |
 | `outlog-logo-primary.svg` | Full logo |
 | `outlog-mark.svg` | Topo mark (favicon source) |

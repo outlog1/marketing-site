@@ -267,6 +267,22 @@
       min-height: 1.5em;
     }
 
+    .about { margin-top: 2rem; }
+    .about h2 {
+      font-family: 'Barlow', sans-serif;
+      font-weight: 600;
+      font-size: 24px;
+      line-height: 1.2;
+      margin-bottom: 0.625rem;
+    }
+    .about p { margin-bottom: 0.75rem; }
+    .about ul { padding-left: 1.25rem; margin-bottom: 0.75rem; }
+    .about li { margin-bottom: 0.375rem; }
+    .about strong { font-weight: 500; }
+
+    .policies { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 0.75rem; }
+    .company { margin-top: 0.5rem; }
+
     footer {
       padding-top: 2.5rem;
       font-size: 14px;
@@ -335,10 +351,28 @@
 
 <iframe data-tally-src="https://tally.so/embed/KY85YM?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1&formEventsForwarding=1" loading="lazy" width="100%" height="320" frameborder="0" marginheight="0" marginwidth="0" title="Outlog - Early Access"></iframe>
 <script>var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach((function(e){e.src=e.dataset.tallySrc}))};if("undefined"!=typeof Tally)v();else if(d.querySelector('script[src="'+w+'"]')==null){var s=d.createElement("script");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s);}</script>
+      <section class="about" aria-labelledby="about-title">
+        <h2 id="about-title">What Outlog does</h2>
+        <p>Outlog is software for fly fishing guides and outfitters in the US.</p>
+        <ul>
+          <li><strong>Booking.</strong> A booking page where your clients pick a trip, a date, and a party size.</li>
+          <li><strong>Schedule.</strong> Every trip and guide in one place.</li>
+          <li><strong>Payments.</strong> Deposits and trip payments go to your own Stripe account. Outlog keeps a platform fee.</li>
+          <li><strong>Follow up.</strong> Trip details and reminders go to your clients by email.</li>
+        </ul>
+        <p>Trips are sold and run by the guide business. Online payments are opening to early access guides.</p>
+      </section>
     </main>
 
     <footer>
       <a href="mailto:john@getoutlog.com">john@getoutlog.com</a>
+      <nav class="policies" aria-label="Policies">
+        <a href="/contact/">Contact</a>
+        <a href="/terms/">Terms</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/refunds/">Refunds and cancellations</a>
+      </nav>
+      <p class="company">Outlog LLC, Colorado</p>
     </footer>
   </div>
 </body>
